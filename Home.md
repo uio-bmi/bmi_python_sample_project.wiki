@@ -1,12 +1,13 @@
-Best practices
 
-# I am new to using Github
+# Getting started
+
+## I am new to using Github
 This section helps you quickly get started using Github.
 1) Make sure you have a Github user, if not register one
 2) Make sure you are a member of the BMI organization on Github
 3) Setup ssh keys with your Github account by following [this guide](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/) 
 
-# I am starting a new Python project
+## I am starting a new Python project
 Here are some best practices that will make it easier for other people in the group to run or develop on your code. Follow these steps when you start out a new project and want to host it in the Github organization. 
 
 ### 1) Structure your project
