@@ -7,17 +7,10 @@ This section helps you quickly get started using Github.
 3) Setup ssh keys with your Github account by following [this guide](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/) 
 
 # I am starting a new Python project
-Here are some best practices that will make it easier for other people in the group to run or develop on your code.
+Here are some best practices that will make it easier for other people in the group to run or develop on your code. Follow these steps when you start out a new project and want to host it in the Github organization. 
 
-### Create a separate directory for each project on your machine. 
-Your local folder structure could for instance look like this:
-
-    allProjects/
-       project1/
-       some-other-project/
-
-### Structure inside your project folder
-We suggest you have the following structure. This will make it easy for other people to install your code locally and to run tests that might exist:
+### 1) Structure your project
+We suggest you have the following structure for your project. This setup will make it easy for other people to install your code themselves:
 
     myProject/
         myProject/
@@ -26,8 +19,21 @@ We suggest you have the following structure. This will make it easy for other pe
             subfolder/
                 otherFiles.py
         tests/
+            someTest.py
 
-The essential part is that you *don't put all your python files right within the top folder*. Instead, you have another level. This subfolder is typically called the same as the parent folder. At the same level, you have a *test* folder. Another folder that can exist at this level is for instance a *docs* folder.
+In the beginning, you don't need the test folder. The important part here is that you have two levels of folders: One folder called *myProject* within a parent folder called *myProject* (where you change *myProject* with the name of your project). This way, you can have additional folders (such as *tests*, *docs*, *data*).
+
+### 2) Get your code on Github
+
+1) Go to Github.com and create a new repository. Important: Choose the organization as owner.
+2) Since you already have a project locally, we don't need to clone. Just add this new repo as a remote. Go to your project folder in the terminal. Then do:
+    git init
+    git remote add origin git@github.com:organization/**name-of-repo-here**.git
+3) Now you are all set. You can commit and push code. Test it by doing:
+    git commit -am 'Initial commit'
+    git push origin master
+
+
           
        
 
