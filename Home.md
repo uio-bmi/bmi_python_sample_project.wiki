@@ -8,6 +8,7 @@ This wiki aims to give a short description of best practices and standards that 
 
        
 # List of useful topics
+You can jump directly to a specific guide:
 - Recommended Python folder structure
 - Using ssh-keys with Github
 - Unit testing in Python
