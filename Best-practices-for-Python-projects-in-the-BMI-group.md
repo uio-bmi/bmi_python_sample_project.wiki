@@ -1,3 +1,5 @@
+# Best practices for Python projects in the BMI group
+
 This wiki aims to give a short description of best practices and standards that we try to follow when developing  Python projects in the BMI group. Guide for other types of projects (e.g. R) will be created later. Choose one of the three subguides, depending on your needs/experience:
 
 1) [[I am new to using git, and want ot host my Python project here|]] 
@@ -5,6 +7,12 @@ This wiki aims to give a short description of best practices and standards that 
 3) [[I am experienced with Python and Git, and just want to get a quick overview of the practices used here|]]
 
        
+# List of useful topics
+- Recommended Python folder structure
+- Using ssh-keys with Github
+- Unit testing in Python
+- Using Sphinx to create documentation for your project
+
 
 
 
