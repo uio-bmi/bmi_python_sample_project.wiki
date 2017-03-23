@@ -13,6 +13,7 @@ You can jump directly to a specific guide:
 - Using ssh-keys with Github
 - Unit testing in Python
 - Using Sphinx to create documentation for your project
+- Using git with Pycharm
 
 
 
