@@ -20,7 +20,9 @@ A virtual environment is an isolated environment where Python and specific Pytho
 2) Create a virtual environment for your project. This command will create a folder that is your virtual environment. You can run it inside your project directory, but make sure you do not add the the virtual environment folder to you git repository: `virtualenv YOUR_NAME_OF_THE_ENVIRONMENT`
 3) Activate the virtual environment. Run `source YOUR_NAME_OF_THE_ENVIRONMENT/bin/activate`
 
-The terminal you are in should now show the name of the virtualenvironment to the left, indicating that this environment is now *active*. This means that whenever you do `pip install somepackage`, that package will be installed only to that virtual environment.
+The terminal you are in should show the name of the virtualenvironment to the left, indicating that this environment is now *active*. This means that whenever you do `pip install somepackage`, that package will be installed only to that virtual environment. To leave the virtual environment, run `deactivate`.
+
+The big benefit is that now you can do `pip freeze > requirements.txt`, and requirements.txt will contain all the packages in the environment. Make sure that requirements.txt is added to your repository. When you or someone else want to run your code on a new computer, all they need to to is `pip install requirement.txt' (preferably within a virtual environment again), leaving them with the exact same setup that you had when you developed the code.
 
 
   
