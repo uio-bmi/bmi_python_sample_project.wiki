@@ -12,7 +12,7 @@ This wiki aims to give a short description of best practices and standards that 
 - [[Very basic guide on how to create a github repository in the *uio-bmi*|Creating a repository in the BMI organization and pushing your code]]
 - [[Using Sphinx to create documentation for your project|Documenting your Python project]]
 - [[Structuring your Python project|Structuring your Python project]]
-- [[Dealing with Python dependencies|Handling with Python dependencies]]
+- [[Dealing with Python dependencies|Handling Python dependencies]]
 - [[Writing unit tests|Unit tests]]
 - Setting up Pycharm to work with git
 - Useful Pycharm tricks and tips
