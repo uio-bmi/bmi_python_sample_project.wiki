@@ -9,8 +9,8 @@ This wiki aims to give a short description of best practices and standards that 
        
 # Overview of guides in this wiki
 - [Using ssh-keys with Github](https://help.github.com/articles/connecting-to-github-with-ssh/)
-- Very basic guide on how to create a github repository in the *uio-bmi*
-- Using Sphinx to create documentation for your project
+- [[Very basic guide on how to create a github repository in the *uio-bmi*|Creating a repository in the BMI organization and pushing your code]]
+- [[Using Sphinx to create documentation for your project|Documenting your Python project]]
 - [[Structuring your Python project|Structuring your Python project]]
 - [[Dealing with Python dependencies|Handling with Python dependencies]]
 - [[Writing unit tests|Unit tests]]
