@@ -1,6 +1,6 @@
 Here are some best practices that will make it easier for other people in the group to run or develop on your code. Jump to one of the two following sections, depending on whether you already have a project locally on your computer, or you are starting a new Python project:
 
-NB: All guidelines here are *suggestions*. By following these, it will be easier for other people in the group to run or reuse your code. If find mistakes of want to suggest changes, please feel free to edit the guide. 
+NB: All guidelines here are *suggestions*. By following these, it will be easier for other people in the group to run or reuse your code. If you find mistakes of want to suggest changes, please feel free to edit the guide. 
 
 ## I have a Python project locally on my computer, and want to host it here
 
