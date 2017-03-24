@@ -1,4 +1,4 @@
-# Best practices for Python projects in the BMI group
+# About
 
 This wiki aims to give a short description of best practices and standards that we try to follow when developing  Python projects in the BMI group. Guides for other types of projects (e.g. R) will be created later. Choose one of the three subguides, depending on your needs/experience:
 
