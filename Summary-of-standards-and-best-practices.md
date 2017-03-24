@@ -2,5 +2,5 @@ This is a quick overview of the practices we suggest everyone follows for their 
 
 1. Structure your program according to [[this|Structuring-your-python-project]]
 2. [[Put tests|Unit tests]] in a *tests* directory (we want to have hooks that automatically run all tests in the future
-3. [[Put all dependencies|Handling Python dependcies]] in a requirements.txt file.
+3. [[Put all dependencies|Handling Python dependencies]] in a requirements.txt file.
 
