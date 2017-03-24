@@ -7,13 +7,16 @@ This wiki aims to give a short description of best practices and standards that 
 3) [[I am experienced with Python and git, and just want to get a quick overview of the practices used here|Summary of standards and best practices]]
 
        
-# List of useful topics
-You can jump directly to a specific guide:
-- Recommended Python folder structure
+# Overview of guides in this wiki
+- Introduction to git and github
 - Using ssh-keys with Github
-- Unit testing in Python
+- Very basic guide on how to create a github repository in the *uio-bmi*
 - Using Sphinx to create documentation for your project
-- Using git with Pycharm
+- Structuring your Python project
+- Dealing with Python dependencies
+- Wrtiting unit tests
+- Setting up Pycharm to work with git
+- Useful Pycharm tricks and tips
 
 
 
