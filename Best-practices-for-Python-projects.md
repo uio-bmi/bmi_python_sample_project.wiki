@@ -11,9 +11,7 @@ NB: All guidelines here are *suggestions*. By following these, it will be easier
 ## I am starting a new Python project from scratch
 
 ### 1) Structure your project
-We strongly recomment that you use [[this structure|Structuring your Python Project]]. If you have done this before, the following commands will clone our sample repo, giving you the basic setup you need:
-
-    git clone ... -origin sample-project NAME_OF_YOUR_PROJECT
+We strongly recomment that you use [[this structure|Structuring your Python Project]].
 
 ### 2) Create a repository at Github
 Create a repository at Github choosing *uio-bmi* as the owner, and push your code. [[Click here|Creating a github repository in the BMI organization]] for a step-by-step guide if you have not done this before.
