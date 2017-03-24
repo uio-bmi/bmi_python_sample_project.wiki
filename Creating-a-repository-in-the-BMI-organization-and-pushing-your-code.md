@@ -6,7 +6,9 @@
 
 3) Now you can commit and push your code. Test that it works by doing:    
 
+
+
     git add **somefile**
     git commit -m 'Initial commit'
     git push origin master
-          
+
