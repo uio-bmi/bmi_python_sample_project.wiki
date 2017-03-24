@@ -4,7 +4,7 @@ NB: All guidelines here are *suggestions*. By following these, it will be easier
 
 ## I have a Python project locally on my computer, and want to host it here
 
-1) (Optional) Structure your project according to [[our suggested structure|Folder structure for Python projects]].
+1) (Optional) Structure your project according to [[our suggested structure|Structuring your Python project]].
 2) Create a repository at Github choosing *uio-bmi* as the owner, and push your code. [[Click here|Creating a github repository]] for a step-by-step guide if you have not done this before.
 
 
