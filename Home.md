@@ -19,5 +19,3 @@ This wiki aims to give a short description of best practices and standards that 
 - Useful Pycharm tricks and tips
 
 
-
-
