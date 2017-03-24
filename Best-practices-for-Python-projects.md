@@ -9,7 +9,6 @@ NB: All guidelines here are *suggestions*. By following these, it will be easier
 
 
 ## I am starting a new Python project from scratch
-We suggest you follow these guidelines. That way, it will be straight-forward to handle dependencies, create unit-tests, and create documentation for your project. Also, by following these guidelines, your project will have the same setup as other projects in the group, making it easier for others to use your code.
 
 ### 1) Structure your project
 We strongly recomment that you use [[this structure|Structuring your Python Project]]. If you have done this before, the following commands will clone our sample repo, giving you the basic setup you need:
