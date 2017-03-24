@@ -6,6 +6,6 @@ Make sure you understand the pure basics of Git (initializing a repository, comm
 # 2) Register a user at Github
 Simply register a user if you don't have one, and ask someone to add you to the BMI organization. This will let you host your code within the organization.
 
-# 3) Create your repository at Github
+# 3) Host your code at Github
 Now you are ready to create a repository at Github and push your code to it. [[This guide will give you all the necessary information|Best practices for Python projects]].
 
