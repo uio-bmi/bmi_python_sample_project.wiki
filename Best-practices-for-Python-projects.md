@@ -11,8 +11,19 @@ NB: All guidelines here are *suggestions*. By following these, it will be easier
 ## I am starting a new Python project from scratch
 We suggest you follow these guidelines. That way, it will be straight-forward to handle dependencies, create unit-tests, and create documentation for your project. Also, by following these guidelines, your project will have the same setup as other projects in the group, making it easier for others to use your code.
 
-1) [[Structure your project|Folder structure for Python projects]]
-2) [[Consider to specify the dependencies of your project|Dealing with Python dependencies]]
-3) Simply create a reposity[[Get your code onto Github|Creating a repository in the BMI organization and pushing your code]]
+### 1) Structure your project
+We strongly recomment that you use [[this structure|Structuring your Python Project]]. If you have done this before, the following commands will clone our sample repo, giving you the basic setup you need:
+
+    git clone ... -origin sample-project NAME_OF_YOUR_PROJECT
+
+### 2) Create a repository at Github
+Create a repository at Github choosing *uio-bmi* as the owner, and push your code. [[Click here|Creating a github repository]] for a step-by-step guide if you have not done this before.
+ [[Structure your project|Folder structure for Python projects]]
+
+# After initial setup
+- Consider specifying dependencies for your project using *pip*. This will make it much easier for both you  other people to run your code in the future
+- Read our best practices for unit tests
+- Want to document your code? Here is a quick guide.
+- 
 
 
