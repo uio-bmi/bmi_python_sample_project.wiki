@@ -13,7 +13,7 @@ This wiki aims to give a short description of best practices and standards that 
 - Using Sphinx to create documentation for your project
 - [[Structuring your Python project|Structuring your Python project]]
 - [[Dealing with Python dependencies|Handling with Python dependencies]]
-- [[Writing unit tests|Unit testing]
+- [[Writing unit tests|Unit tests]]
 - Setting up Pycharm to work with git
 - Useful Pycharm tricks and tips
 
