@@ -8,13 +8,12 @@ This wiki aims to give a short description of best practices and standards that 
 
        
 # Overview of guides in this wiki
-- Introduction to git and github
-- Using ssh-keys with Github
+- [Using ssh-keys with Github](https://help.github.com/articles/connecting-to-github-with-ssh/)
 - Very basic guide on how to create a github repository in the *uio-bmi*
 - Using Sphinx to create documentation for your project
-- Structuring your Python project
-- Dealing with Python dependencies
-- Wrtiting unit tests
+- [[Structuring your Python project|Structuring your Python project]]
+- [[Dealing with Python dependencies|Dealing with Python dependencies]]
+- [[Writing unit tests|Unit testing]
 - Setting up Pycharm to work with git
 - Useful Pycharm tricks and tips
 
