@@ -4,7 +4,7 @@
 
 Now you can commit and push your code. Test that it works by doing:    
 
-    git add **somefile**
+    git add name-of-your-file
     git commit -m 'Initial commit'
     git push origin master
 
