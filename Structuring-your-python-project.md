@@ -1,4 +1,4 @@
-We suggest you have the following structure for your project. This setup will make it easy for other people to install your code themselves:
+We suggest you have the following structure for all your projects. This setup will make it easy for other people to install your code or develop further on it:
 
     myProject/
         myProject/
