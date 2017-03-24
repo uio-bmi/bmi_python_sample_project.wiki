@@ -9,4 +9,10 @@ We suggest you have the following structure for all your projects. This setup wi
         tests/
             someTest.py
 
-In the beginning, you don't need the test folder. The important part here is that you have two levels of folders: One folder called *myProject* within a parent folder called *myProject* (where you change *myProject* with the name of your project). This way, you can have additional folders (such as *tests*, *docs*, *data*).
+The important part here is that you have two levels of folders: One folder called *myProject* within a parent folder called *myProject* (where you change *myProject* to the name of your project). This way, you can have additional folders (such as *tests*, *docs*, *data* etc) that are not intermingled wit your actual Python code.
+
+You can clone our sample repository in order to start out a new project with this structure:
+
+    git clone ....
+    
+For more details, check out [this guide](http://python-guide-pt-br.readthedocs.io/en/latest/writing/structure/).
