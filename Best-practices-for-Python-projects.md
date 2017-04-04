@@ -17,7 +17,7 @@ We strongly recomment that you use [[this structure|Structuring your Python Proj
 Create a repository at Github choosing *uio-bmi* as the owner, and push your code. [[Click here|Creating a github repository in the BMI organization]] for a step-by-step guide if you have not done this before.
 
 # After initial setup
-- Consider specifying dependencies for your project using *pip*. This will make it much easier for both you  other people to run your code in the future
+- [[Consider specifying dependencies|Handling Python dependencies]] for your project using *pip*. This will make it much easier for both you  other people to run your code in the future
 - Read our best practices for unit tests
 - Want to document your code? Here is a quick guide.
 - 
