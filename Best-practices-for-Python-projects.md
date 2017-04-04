@@ -18,7 +18,7 @@ Create a repository at Github choosing *uio-bmi* as the owner, and push your cod
 
 # After initial setup
 - [[Consider specifying dependencies|Handling Python dependencies]] for your project using *pip*. This will make it much easier for both you  other people to run your code in the future
-- [[Unit tests|Read our best practices]] for unit tests
+- [[Read our best practices|Unit tests]] for unit tests
 - Want to make documentation for your code? Here is a quick guide.
 
 
