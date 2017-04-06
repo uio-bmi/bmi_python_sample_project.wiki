@@ -6,6 +6,18 @@ This wiki aims to give a short description of best practices and standards that 
 2) [[I have some experience with git and Python, and want to host my Python project here|Best practices for Python projects]]
 3) [[I am experienced with Python and git, and just want to get a quick overview of the practices used here|Summary of standards and best practices]]
 
+# Create a new Python project by cloning this repo
+If you have done this before, and just want to start a new Python project, you can clone this repository (replace YOUR_PROJECT_NAME_HERE):
+
+    PROJECT_NAME="YOUR_PROJECT_NAME_HERE"
+    git clone https://github.com/uio-bmi/bmi_python_sample_project.git YOUR_PROJECT_NAME
+    cd PROJECT_NAME
+    mv -r myproject PROJECT_NAME
+
+    # Remove this remote, as you probably will add your own later
+    git remote remove origin
+    
+
        
 # Overview of guides in this wiki
 - [Using ssh-keys with Github](https://help.github.com/articles/connecting-to-github-with-ssh/)
