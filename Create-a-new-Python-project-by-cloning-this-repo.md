@@ -8,3 +8,4 @@ If you have done this before, and just want to start a new Python project, you c
 
     # Remove this remote, as you probably will add your own later
     git remote remove origin
+
